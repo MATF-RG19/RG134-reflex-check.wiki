@@ -1,6 +1,6 @@
 ### **Uradjeno:**
 
-Ubacio sam tekst, sredio sudar mete i prepreke
+Ubacio sam tekst, sredio sudar metka i prepreke
 
 ### **Plan za sledecu nedelju:**
 
