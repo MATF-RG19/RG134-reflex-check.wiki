@@ -2,7 +2,7 @@
 
 Napravio prepreke i sredio pozadinu
 
-### **Plan za sledecu nedelju:**
+### **Plan za sledecu fazu:**
 
 Ubaciti tekst, srediti sudar metka i prepreke
 
