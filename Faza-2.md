@@ -1,8 +1,8 @@
-### **Uradjeno**
+### **Uradjeno:**
 
-Pozicionirao kameru, i sredio ispaljivanje metkova
+Pozicionirao kameru, i sredio ispaljivanje metaka
 
-### **Plan za sledecu nedelju:**
+### **Plan za sledecu fazu:**
 
 Napraviti prepreke
 
