@@ -2,7 +2,7 @@
 
 Pomeranje kamere, dodati pauzu, srediti jos malo tekst
 
-### **Plan za sledecu nedelju:**
+### **Plan za sledecu fazu:**
 
 Dodati teksture, srediti jos malo kod i poraditi na jos nekim sitnim detaljima
 
