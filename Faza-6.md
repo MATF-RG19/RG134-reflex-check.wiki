@@ -2,7 +2,7 @@
 
 Kompleksniji model mete, animacija kada dodje do sudara mete i metka
 
-### **Plan za sledecu nedelju:**
+### **Plan za sledecu fazu:**
 
 Pomeranje kamere, dodati pauzu, srediti jos malo tekst
 
